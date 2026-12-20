@@ -11,7 +11,10 @@ Offline incident-reconstruction lab for a fictional teaching portal outage. Focu
 ## Files
 - [`worksheet.md`](./worksheet.md) — Full analyst notes and evidence mapping.
 - [`proof-80-80.png`](./proof-80-80.png) — Week 1 Lab 3 result (80/80 Gold Medal).
-  
+
+  - ## Proof of Completion
+![Week 1 Lab 3 Result — 80/80 Gold Medal](./proof-80-80.png)
+
 ## Incident & Custody Flow
 
 ```mermaid
