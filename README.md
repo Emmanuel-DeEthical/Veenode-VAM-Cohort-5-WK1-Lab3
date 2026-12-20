@@ -8,6 +8,10 @@
 ## Overview
 Offline incident-reconstruction lab for a fictional teaching portal outage. Focused on building the response timeline, mapping cybersecurity roles, preserving chain of custody (`EV-105`), and separating confirmed facts from unverified attribution.
 
+## Files
+- [`worksheet.md`](./worksheet.md) — Full analyst notes and evidence mapping.
+- [`proof-80-80.png`](./proof-80-80.png) — Week 1 Lab 3 result (80/80 Gold Medal).
+  
 ## Incident & Custody Flow
 
 ```mermaid
